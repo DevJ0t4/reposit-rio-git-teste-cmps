@@ -1,0 +1,15 @@
+{% if landingPage and section.settings.enabled %}
+     <div class="section-lp" id="{{ section.id }}">
+        <div class="container">
+
+            {% if section.settings.title %}
+                <div class="section-header center">
+                    <h2 class="title-section"> {{ section.settings.title }} </h2>
+                </div>
+            {% endif %}
+
+            {{ landingPage.render('product', product.id) | raw }}
+
+        </div>
+    </div>
+{% endif %}

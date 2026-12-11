@@ -1,0 +1,21 @@
+{
+    "name": "Landing pages",
+    "template": "snippets/product-lp",
+    "limit": 1,
+    "visible": true,
+    "defaults": {
+        "blocks": [],
+        "settings": {
+            "enabled": true
+        }
+    },
+    "blocks": [],
+    "settings": [
+        {
+            "info": "**Atenção:** Acesse as configurações da Landing Page no [painel da plataforma]({{store-url}}/admin/settings/sections).",
+            "type": "text",
+            "label": "Título",
+            "id": "title"
+        }
+    ]
+}
